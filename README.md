@@ -14,6 +14,9 @@ Generate Pull Request descriptions for the Zart durable execution engine. Analyz
 ### [zart-spec](skills/zart-spec/SKILL.md)
 Create structured specifications for the Zart durable execution engine. Ensures specs follow project conventions, include required elements (quality gates, phase plans, rationales, before/after scenarios, risk & mitigation, breaking changes), and align with existing spec structure.
 
+### [zart-feature](skills/zart-feature/SKILL.md)
+End-to-end feature development workflow agent for Zart, using `dex` for orchestration and progress tracking, integrating `zart-spec`, `zart-review`, and `zart-pr` skills.
+
 ## Installation
 
 Install skills using `npx add-skill`:
@@ -22,6 +25,7 @@ Install skills using `npx add-skill`:
 npx add-skill paulosuzart/zart-skills/skills/zart-review
 npx add-skill paulosuzart/zart-skills/skills/zart-pr
 npx add-skill paulosuzart/zart-skills/skills/zart-spec
+npx add-skill paulosuzart/zart-skills/skills/zart-feature
 ```
 
 Or install via the [`skills`](https://www.npmjs.com/package/skills) package:
